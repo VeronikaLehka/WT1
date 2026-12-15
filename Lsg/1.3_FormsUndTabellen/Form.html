@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de-ch">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontaktformular</title>
+</head>
+<body>
+    <h1>Kontaktformular</h1>
+
+    <form>
+        <fieldset>
+            <legend>Persönliche Informationen</legend>
+
+            <h2>Kontaktinformationen</h2>
+
+            <label for="vorname">Vorname: *</label>
+            <input type="text" id="vorname" name="vorname"
+                   placeholder="Ihr Vorname" required>
+
+            <label for="nachname">Nachname: *</label>
+            <input type="text" id="nachname" name="nachname"
+                   placeholder="Ihr Nachname" required>
+            <br><br>
+
+            <label for="strasse">Name der Strasse:</label>
+            <input type="text" id="strasse" name="strasse"
+                   placeholder="Ihr Strassenname">
+
+            <label for="hausnummer">Nummer des Hauses:</label>
+            <input type="text" id="hausnummer" name="hausnummer"
+                   placeholder="Ihre Hausnummer">
+            <br><br>
+
+            <label for="postleitzahl">Postleitzahl:</label>
+            <input type="text" id="postleitzahl" name="postleitzahl"
+                   placeholder="Postleitzahl">
+
+            <label for="wohnort">Wohnort:</label>
+            <input type="text" id="wohnort" name="wohnort"
+                   placeholder="Ihr Wohnort">
+
+            <label for="land">Land:</label>
+            <select id="land" name="land">
+                <option value="ch" selected>Schweiz</option>
+                <option value="de">Deutschland</option>
+                <option value="at">Österreich</option>
+            </select>
+            <br><br>
+
+            <label for="telefon">Telefonnummer (privat): *</label>
+            <input type="tel" id="telefon" name="telefon"
+                   placeholder="Ihre Telefonnummer" required>
+
+            <label for="mobiltelefon">Mobiltelefonnummer (privat): *</label>
+            <input type="tel" id="mobiltelefon" name="mobiltelefon"
+                   placeholder="Ihre Mobiltelefonnummer" required>
+            <br><br>
+
+            <label for="email">E-Mail: *</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Ihre E-Mail-Adresse" required>
+
+            <h2>Angaben zu Ihrer Person</h2>
+
+            <label for="geburtsdatum">Geburtsdatum:</label>
+            <input type="date" id="geburtsdatum" name="geburtsdatum">
+            <br><br>
+
+            <fieldset>
+                <legend>Geschlecht</legend>
+
+                <input type="radio" id="maennlich" name="geschlecht" value="maennlich">
+                <label for="maennlich">Männlich</label>
+
+                <input type="radio" id="weiblich" name="geschlecht" value="weiblich">
+                <label for="weiblich">Weiblich</label>
+            </fieldset>
+            <br>
+
+            <fieldset>
+                <legend>Zivilstand</legend>
+
+                <input type="radio" id="verheiratet" name="zivilstand" value="verheiratet">
+                <label for="verheiratet">Verheiratet</label>
+
+                <input type="radio" id="ledig" name="zivilstand" value="ledig">
+                <label for="ledig">Ledig</label>
+            </fieldset>
+
+            <p>* Pflichtfelder</p>
+            <button type="submit">Absenden</button>
+        </fieldset>
+    </form>
+</body>
+</html>
